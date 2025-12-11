@@ -1,0 +1,1 @@
+This Repo contains versions of CC1200 and IAM20380 library used at Xanthus lauches 1/2. The other library used is the SparkFun_MMC5983MA_Arduino_Library, version 1.1.4.
